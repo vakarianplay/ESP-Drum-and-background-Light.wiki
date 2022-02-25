@@ -1,8 +1,8 @@
 # ESP-Drum-and-background-Light wiki!
 
 ## Общая схема проекта.
-![](https://github.com/vakarianplay/readmepic/blob/main/wemos%20led%20controller.png)
 
+![](https://github.com/vakarianplay/readmepic/blob/main/wemos%20led%20controller.png)
 
 ***
 
